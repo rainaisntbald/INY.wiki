@@ -1,0 +1,1 @@
+The wiki contains the details you need to know in order to use INY
